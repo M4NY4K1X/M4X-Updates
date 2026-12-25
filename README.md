@@ -1,13 +1,12 @@
-# M4X für Windows
+# M4X für Windows – geschlossene Testversion
 
-**[Vollversion 2.7.37 herunterladen (ZIP, 54 MB)](https://github.com/M4NY4K1X/M4X-Updates/releases/download/v2.7.37/M4X-Vollversion-2.7.37.zip)**
+M4X ist eine Diagnose- und Reparatur-App für Windows. Die Testversion ist **nur für eingeladene Tester**.
 
-Für die Erstinstallation den Ordner **M4X** vollständig entpacken und **Max.exe** starten. Guardian startet automatisch. Alle sechs Figuren sind enthalten. KI und Pet lassen sich per Rechtsklick auf das MAX-Symbol unter **Erweiterungen** einschalten. Externe KI-Modelle und Sprachpakete sind separat erhältlich.
+- Installation nur mit persönlichem **Einladungscode** über `M4X-Installer.exe` (unter Releases).
+- Programm und Updates liegen hier nur **verschlüsselt** und **signiert**; ohne Code lassen sie sich nicht entpacken.
+- Kein Quellcode in diesem Repository.
 
-Die öffentliche Testversion enthält die Konfiguration für signierte Updates und keinen privaten Zugang für Testberichte.
+## Lizenz
 
-## Updates
-
-[Neueste Veröffentlichung](https://github.com/M4NY4K1X/M4X-Updates/releases/latest)
-
-Das Paket **M4X-Paket-…zip** und die Manifestdateien sind für die Updatefunktion vorgesehen. Zur Erstinstallation die **Vollversion** oben verwenden.
+© 2026 M4NY4K1X. Alle Rechte vorbehalten.
+Nutzung nur für eingeladene Tester. Weitergabe, Veröffentlichung, Verkauf, Veränderung und Rückübersetzung (Dekompilieren) sind ohne schriftliche Erlaubnis untersagt.
